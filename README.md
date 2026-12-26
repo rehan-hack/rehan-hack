@@ -71,11 +71,10 @@ I believe in learning by building, documenting my progress, and improving every 
 
 ## 🤝 Connect With Me
 
-- GitHub: [@zaynkhan2529-hue](https://github.com/zaynkhan2529-hue)
+- GitHub: [@rehan-hack](https://github.com/rehan-hack)
 
 More professional links coming soon!
 
 
 ⭐ Thanks for visiting my profile!
-
-https://github.com/zaynkhan2529-hue
+(https://github.com/rehan-hack)
